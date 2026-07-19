@@ -1,0 +1,9 @@
+[package]
+name = "ea-store"
+version = "0.1.0"
+authors = ["gilvex"]
+edition = "2024"
+publish = false
+
+[dependencies]
+thiserror = { workspace = true }

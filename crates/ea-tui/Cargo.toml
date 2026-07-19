@@ -1,0 +1,12 @@
+[package]
+name = "ea-tui"
+version = "0.1.0"
+authors = ["gilvex"]
+edition = "2024"
+publish = false
+
+[dependencies]
+ea-engine = { path = "../ea-engine" }
+ea-store = { path = "../ea-store" }
+ea-index = { path = "../ea-index" }
+ratatui = { workspace = true }

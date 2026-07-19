@@ -1,0 +1,13 @@
+[package]
+name = "ea-server"
+version = "0.1.0"
+edition = "2024"
+authors = ["gilvex"]
+publish = false
+
+[dependencies]
+ea-engine = { path = "../ea-engine" }
+ea-store = { path = "../ea-store" }
+ea-index = { path = "../ea-index" }
+ea-proto = { path = "../ea-proto" }
+axum = { workspace = true }
